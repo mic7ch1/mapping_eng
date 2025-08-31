@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Hanjun Eight Banners Biographies Activities Map</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css" integrity="sha256-kLaT2GOSpHechhsozzB+flnD+zUyjE2LlfWPgU04xyI=" crossorigin="" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha256-YU3qCpj/P06tdPBJGPax0bm6Q1wltfwjsho5TR4+TYc=" crossorigin="">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" integrity="sha256-YSWCMtmNZNwqex4CEw1nQhvFub2lmU7vcCKP+XVwwXA=" crossorigin="">
+    <link rel="stylesheet" href="https://unpkg.com/nouislider@15.7.0/dist/nouislider.min.css" integrity="sha256-nckVXP1jMdH1YpiBrAvGOSgkP6TB2DsXzkkhtSAL4K4=" crossorigin="">
+    <link rel="stylesheet" href="mapStyles.css">
+  </head>
+  <body>
+    <h1>Hanjun Eight Banners Biographies with Activities Map</h1>
+    <div style="margin: 20px">
+      <label><strong>Person:</strong></label>
+      <div id="person-filter-checkboxes" style="margin-bottom: 10px;"></div>
+    </div>
+
+    <div style="margin: 20px">
+      <label for="source-filter"><strong>Source:</strong></label>
+      <div id="source-filter-checkboxes" style="margin-bottom: 10px;"></div>
+    </div>
+
+    <div style="margin: 20px">
+      <label for="cannon-filter"><strong>Cannon Type:</strong></label>
+      <div id="cannon_eng-filter-checkboxes" style="margin-bottom: 10px;"></div>
+    </div>
+    
+    <div style="margin: 20px">
+      <label for="action_eng-filter"><strong>Action Type:</strong></label>
+      <div id="action_eng-filter-checkboxes" style="margin-bottom: 10px;"></div>
+      </div>
+      
+
+    <div style="margin: 20px">
+      <label for="year-filter"><strong>Select Year Range:</strong></label>
+      <div id="year-slider" style="margin-left: 10px; margin-right: 5%; margin-top: 45px; margin-bottom: 35px; z-index: 1;"></div>
+    </div>
+
+    <div style="margin: 20px; margin-top: 80px; z-index: 600;">
+      <button id="filter-button">Update Filters</button> <span id="updateReminder" style="color:red; display:none">Click to update the map!!</span>
+    </div>
+
+    <div id="map" style="margin-top: 20px;"></div>
+    <button id="scrollTopButton" title="Back to top" aria-label="Back to top">
+      <span>Top</span>
+    </button>
+  
+    <div>
+      <img src="img/Fig_1.png" alt="chart" width="100%">
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.3/dist/leaflet.js" integrity="sha256-WBkoXOwTeyKclOHuWtc+i2uENFpDZ9YPdf5Hf+D7ewM=" crossorigin=""></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" integrity="sha256-Hk4dIpcqOSb0hZjgyvFOP+cEmDXUKKNE/tT542ZbNQg=" crossorigin=""></script>
+    <script src="https://unpkg.com/nouislider@15.7.0/dist/nouislider.min.js" integrity="sha256-mV1eAb0l7MOOqzqnLfbryr3GlZtpPqGkkBwqGMpuNqY=" crossorigin=""></script>
+    <script src="events.json"></script>
+    <script type="module" src="mapScript.js"></script>
+  </body>
+</html>
